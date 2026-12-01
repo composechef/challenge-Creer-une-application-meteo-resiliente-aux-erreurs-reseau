@@ -2,7 +2,7 @@
 
 Solution du challenge ComposeChef **[« Créer une application météo résiliente aux erreurs réseau »](https://composechef.com/fr/challenges)**.
 
-Alizé est une application météo pour Android. Elle affiche la météo de Dakar, les prochaines heures et les sept prochains jours, et elle permet de chercher une autre ville. Quand le réseau lâche, elle ne plante pas : elle explique ce qui s'est passé, te laisse réessayer, et garde à l'écran la dernière météo chargée.
+Alizé est une application météo pour Android. Elle affiche la météo d'une Ville, les prochaines heures et les sept prochains jours, et elle permet de chercher une autre ville. Quand le réseau lâche, elle ne plante pas : elle explique ce qui s'est passé, te laisse réessayer, et garde à l'écran la dernière météo chargée.
 
 C'est une façon de résoudre le challenge, pas la seule. Compare-la avec ta version.
 

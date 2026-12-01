@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alizé</string>
+
+    <string name="action_search">Rechercher une ville</string>
+    <string name="action_refresh">Actualiser</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="error_title">Impossible de charger la météo</string>
+    <string name="refresh_failed">Impossible d\'actualiser la météo</string>
+    <string name="search_field_label">Nom de la ville</string>
+    <string name="search_empty">Aucune ville trouvée</string>
+    <string name="temperature">%1$d°</string>
+
+    <!-- Messages d'erreur -->
+    <string name="error_network">Pas de connexion. Vérifie ton réseau puis réessaie.</string>
+    <string name="error_server">Le service météo rencontre un problème. Réessaie dans un instant.</string>
+    <string name="error_rate_limited">Trop de requêtes. Réessaie dans quelques secondes.</string>
+    <string name="error_city_not_found">Cette ville n\'est plus disponible.</string>
+    <string name="error_unknown">Une erreur inattendue est survenue.</string>
+
+    <!-- Écran météo -->
+    <string name="action_back">Retour</string>
+    <string name="feels_like">Ressenti %1$s</string>
+    <string name="metric_humidity">Humidité</string>
+    <string name="metric_wind">Vent</string>
+    <string name="metric_precipitation">Pluie</string>
+    <string name="value_percent">%1$d %%</string>
+    <string name="value_wind">%1$d km/h</string>
+    <string name="updated_at">Mis à jour à %1$s</string>
+    <string name="section_hourly">Prochaines heures</string>
+    <string name="section_daily">7 prochains jours</string>
+    <string name="hour_label">%1$d h</string>
+    <string name="today">Aujourd\'hui</string>
+    <string name="tomorrow">Demain</string>
+    <string name="min_max">%1$s / %2$s</string>
+
+    <!-- Recherche -->
+    <string name="search_hint">Tape au moins deux lettres pour chercher une ville.</string>
+    <string name="search_error">La recherche a échoué. Vérifie ton réseau puis réessaie.</string>
+
+    <!-- Conditions météo -->
+    <string name="condition_clear">Ciel dégagé</string>
+    <string name="condition_partly_cloudy">Partiellement nuageux</string>
+    <string name="condition_cloudy">Nuageux</string>
+    <string name="condition_fog">Brouillard</string>
+    <string name="condition_drizzle">Bruine</string>
+    <string name="condition_rain">Pluie</string>
+    <string name="condition_thunderstorm">Orage</string>
+    <string name="condition_snow">Neige</string>
+    <string name="condition_unknown">Conditions inconnues</string>
+</resources>

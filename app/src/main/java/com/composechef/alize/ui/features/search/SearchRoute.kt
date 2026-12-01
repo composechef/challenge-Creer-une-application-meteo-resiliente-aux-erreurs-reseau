@@ -17,6 +17,7 @@ fun SearchRoute(onCitySelected: (City) -> Unit, onBack: () -> Unit) {
     SearchScreen(
         uiState = uiState,
         onQueryChange = viewModel::onQueryChange,
+        onRetry = viewModel::retry,
         onCitySelected = onCitySelected,
         onBack = onBack,
     )

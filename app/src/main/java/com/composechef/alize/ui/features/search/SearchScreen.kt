@@ -9,6 +9,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -43,6 +44,7 @@ import com.composechef.alize.ui.theme.AlizeTheme
 fun SearchScreen(
     uiState: SearchUiState,
     onQueryChange: (String) -> Unit,
+    onRetry: () -> Unit,
     onCitySelected: (City) -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
@@ -109,9 +111,15 @@ fun SearchScreen(
                     text = stringResource(R.string.search_empty)
                 )
 
-                is SearchUiState.Error -> Message(
-                    text = stringResource(uiState.message)
-                )
+                is SearchUiState.Error -> Column {
+                    Message(text = stringResource(uiState.message))
+                    Button(
+                        onClick = onRetry,
+                        modifier = Modifier.padding(horizontal = 16.dp),
+                    ) {
+                        Text(text = stringResource(R.string.action_retry))
+                    }
+                }
 
                 is SearchUiState.Results -> LazyColumn(
                     modifier = Modifier.padding(top = 8.dp)
@@ -150,6 +158,7 @@ private fun SearchScreenResultsPreview() {
                 )
             ),
             onQueryChange = {},
+            onRetry = {},
             onCitySelected = {},
             onBack = {},
         )
@@ -163,6 +172,7 @@ private fun SearchScreenEmptyPreview() {
         SearchScreen(
             uiState = SearchUiState.Empty,
             onQueryChange = {},
+            onRetry = {},
             onCitySelected = {},
             onBack = {})
     }
@@ -175,6 +185,7 @@ private fun SearchScreenIdlePreview() {
         SearchScreen(
             uiState = SearchUiState.Idle,
             onQueryChange = {},
+            onRetry = {},
             onCitySelected = {},
             onBack = {},
         )
@@ -188,6 +199,7 @@ private fun SearchScreenErrorPreview() {
         SearchScreen(
             uiState = SearchUiState.Error(R.string.error_network),
             onQueryChange = {},
+            onRetry = {},
             onCitySelected = {},
             onBack = {},
         )
